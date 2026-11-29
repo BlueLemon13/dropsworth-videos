@@ -773,6 +773,54 @@
    "slot": "B4",
    "topic": "validating packaging and postage costs in the margin",
    "hook": "Casual secret"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "A1",
+   "topic": "winning product = demand, margin, low competition",
+   "hook": "POV how-to promise"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "A2",
+   "topic": "the three-screen check: demand, supplier, product score",
+   "hook": "direct save-this how-to"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "A3",
+   "topic": "products that solve a problem vs cool products",
+   "hook": "POV self-deprecating"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "A4",
+   "topic": "products under fifteen dollars rarely work with ads",
+   "hook": "casual flex"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "B1",
+   "topic": "ROAS: the ad budget a product can actually afford",
+   "hook": "POV step-by-step"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "B2",
+   "topic": "spotting a trend while it is still climbing",
+   "hook": "direct save-this how-to"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "B3",
+   "topic": "why viral products are already saturated when you see them",
+   "hook": "POV wise"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "B4",
+   "topic": "shipping time kills conversions",
+   "hook": "casual secret"
   }
  ],
  "clips": {
@@ -812,16 +860,16 @@
   "e1_AfqPShwXj_NDJYkjoU37yu_uhYw1ghj6eHEzzv2sSS5tmwZIjXUW": 1,
   "e1_AfqPShx5dhHUvOC6Hcb2MWgQaaZXuk0WuvLPXq6bsmcHcIRwf8_vWw": 1,
   "e1_AfqPShw4F87Ae6QjSETh1Wrld7LKUiAwc-avr7L2YTzF-joONofJ": 1,
-  "e1_AfqPShwLN08iFDDSipBV9nF9BYW0xEOIGKFvTSabJ4bFoxmAhlOdsg": 8,
+  "e1_AfqPShwLN08iFDDSipBV9nF9BYW0xEOIGKFvTSabJ4bFoxmAhlOdsg": 9,
   "e1_AfqPShxG3Thx5Vs2aCIr-byiwCq89fZt5dAdYMl0PGq-iDHMkcMk0Q": 1,
   "e1_AfqPShwWqXUDitO-UBcqAYOq0bHY6BhudzOthFs3OAbaxD0CRYU0": 1,
   "e1_AfqPShzKP9dzISDFn4P9QQ_9OptbnVxEEpKzBEcfQYPWX0g88teQcQ": 8,
-  "e1_AfqPShyupTeF_8OAUyGVLFBTElms-AjY4WBG9rDFNmfeGRngherCcg": 7,
+  "e1_AfqPShyupTeF_8OAUyGVLFBTElms-AjY4WBG9rDFNmfeGRngherCcg": 8,
   "e1_AfqPShycG-93VFGGIsf3VGaoBoty9C62NKoYrOw2vp8fmj8RkuTm": 8,
   "e1_AfqPShwgg2uXh8Zdcn--ltkngU9hEnR_Y_Oy4yT_yUYrkex0rp9SIg": 8,
-  "e1_AfqPShxShlpPj3BWA3lMKxbZ_kXk3NbyJjZHGTTQZI9Qfeu_8Bpy": 7,
+  "e1_AfqPShxShlpPj3BWA3lMKxbZ_kXk3NbyJjZHGTTQZI9Qfeu_8Bpy": 8,
   "e1_AfqPShw7esilH3z0Qn5Z34YAbtTHyIU0c3NBW5D7GGpr0vxEMju8": 8,
-  "e1_AfqPShyhwMNKOkHzQ8aTzjSMae9XB_E8Y_9ZlFBJ3nrK6SmaSYA": 7,
+  "e1_AfqPShyhwMNKOkHzQ8aTzjSMae9XB_E8Y_9ZlFBJ3nrK6SmaSYA": 8,
   "e1_AfqPShybSyCBN10YFl1rG3IiLk69aOTX4k-ExhfvNNg5XX-4pt--": 8,
   "e1_AfqPShzwDjcI8pMG8VAKzqyzCESBa6V8kiyXKdnaBw_iZhMSI0Cg": 4,
   "e1_AfqPShxijaqxYO7LbacJehgrr5KMgPO2heZsZHr_CzvUhSgylQ": 1,
@@ -839,17 +887,17 @@
   "e1_AfqPShxRjr2TLzXMM4cvjnj7Rwf3P-heXrG7og_qbo0vsJVYFI_P": 1,
   "e1_AfqPShzCEF1aDn94D4MJZjOg4o9WnKiUy_NszFEffptFHWUG5xr5": 1,
   "e1_AfqPShyC6Pjx64zFg5Eo9T_ka5LeES4FFw92XBAt01lWgX9GaF5c": 1,
-  "1089589703636819557": 47,
-  "1089589703636819880": 20,
-  "1089589703636819985": 21,
-  "1089589703636819701": 48,
-  "1089589703636819229": 48,
-  "1089589703636819493": 47,
-  "1089589703636820013": 47,
-  "1089589703636819778": 47,
-  "1089589703636819757": 47,
-  "1089589703636819643": 20,
-  "1089589703636820004": 21,
-  "1089589703636819616": 20
+  "1089589703636819557": 51,
+  "1089589703636819880": 22,
+  "1089589703636819985": 22,
+  "1089589703636819701": 51,
+  "1089589703636819229": 51,
+  "1089589703636819493": 51,
+  "1089589703636820013": 51,
+  "1089589703636819778": 51,
+  "1089589703636819757": 51,
+  "1089589703636819643": 22,
+  "1089589703636820004": 22,
+  "1089589703636819616": 22
  }
 }
