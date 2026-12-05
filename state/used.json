@@ -1061,6 +1061,54 @@
    "slot": "B4",
    "topic": "validating customer complaints before restocking",
    "hook": "Casual secret"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "A1",
+   "topic": "the sixty second kill test: demand, rival stores, supplier and product score",
+   "hook": "POV how-to promise"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "A2",
+   "topic": "the supplier price gap: profit per sale before you buy stock",
+   "hook": "direct save-this how-to"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "A3",
+   "topic": "the hours you spend on a product, priced in before you launch",
+   "hook": "POV wise"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "A4",
+   "topic": "one validated winner paying for the next ten tests",
+   "hook": "casual flex"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "B1",
+   "topic": "a four-step read on one product in under two minutes",
+   "hook": "POV step-by-step"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "B2",
+   "topic": "a go or no-go call from three checks",
+   "hook": "direct how-to"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "B3",
+   "topic": "slow validation beats fast testing",
+   "hook": "POV wise"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "B4",
+   "topic": "the ignored product everyone scrolled past",
+   "hook": "casual secret"
   }
  ],
  "clips": {
@@ -1074,7 +1122,7 @@
   "e1_AfqPShxKEub2y35LEwcj5-6_FC_RVAYxT80nV7dy0A_jKZ07Twg": 5,
   "e1_AfqPShxid5adI9k1IDFQZcY79llCvTutrbNTYMUlxamltiDe9yRw": 4,
   "e1_AfqPShzZao19Dk052EWZB4LHwC-D-1CcHmZtGXyYpSa-9bkJuZQA": 4,
-  "e1_AfqPShzK2xUkMqchMBS9X3J8hdRULI2ZyLPkp8ootY039Ctou1U": 9,
+  "e1_AfqPShzK2xUkMqchMBS9X3J8hdRULI2ZyLPkp8ootY039Ctou1U": 10,
   "e1_AfqPShz0T7GzOEWbTNBiCotYwNRwOkhZDdJsOJWkwonZ2Shb1w": 5,
   "e1_AfqPShyq2P8Jtius1kbjFZbD91LpDdkXc9Tsr8AMJ93J2SIKqeY": 4,
   "e1_AfqPShzL55YMsMDQ0j0JktjQFhcvyjNtM4MYFzFpux_kudWcy3E5": 3,
@@ -1086,11 +1134,11 @@
   "e1_AfqPShwkBhOgODj84XAeVtb4lWR9c7Q7YODSzFzpyVeWbJlMg6H97A": 2,
   "e1_AfqPShwat9Djx7c02oKawQz7RoK80nUjCG32KaSJNC5ItzI6pUoi": 2,
   "e1_AfqPShwso_1O6UuywBVoG93SMYHZElGj4bGRzEywC203Qm0k3AjV": 5,
-  "e1_AfqPShyUXnI4E6qWsPYV_M3_ibcECRZ6eyu0upGnc6E2iJENEtk": 9,
+  "e1_AfqPShyUXnI4E6qWsPYV_M3_ibcECRZ6eyu0upGnc6E2iJENEtk": 10,
   "e1_AfqPShy9brXpekrhsdVcJRtiV6SuKUlHw4HxGUiiObFs1Q555A": 1,
   "e1_AfqPShznMVOvOLkZNe0kR96wAFVxCPEcxo6oBnPY1pJ1zLEEqE8cVA": 1,
   "e1_AfqPShwk1dHs2jbnxOlcTYpk5U8clrb2XzYvldx_Kdrl5cg7ejw03Q": 1,
-  "e1_AfqPShxn75MDlsMvBUf05rZFWmKlVfCR6FMjp3Kog9o-71i-aqI": 9,
+  "e1_AfqPShxn75MDlsMvBUf05rZFWmKlVfCR6FMjp3Kog9o-71i-aqI": 10,
   "e1_AfqPShziUI1NQfISz_DOwN93RBtX8AXL9QwXNKou9swrFDXLm0k": 3,
   "e1_AfqPShyJ-17N5GYjLde8K55J_nGcLgHatLnqVyomrwmx1KC8Tw": 10,
   "e1_AfqPShw5g406W9_cecFQGs-JfBKWrm4ehcftyCJILt6OfcH--g": 1,
@@ -1106,7 +1154,7 @@
   "e1_AfqPShzKP9dzISDFn4P9QQ_9OptbnVxEEpKzBEcfQYPWX0g88teQcQ": 10,
   "e1_AfqPShyupTeF_8OAUyGVLFBTElms-AjY4WBG9rDFNmfeGRngherCcg": 10,
   "e1_AfqPShycG-93VFGGIsf3VGaoBoty9C62NKoYrOw2vp8fmj8RkuTm": 10,
-  "e1_AfqPShwgg2uXh8Zdcn--ltkngU9hEnR_Y_Oy4yT_yUYrkex0rp9SIg": 9,
+  "e1_AfqPShwgg2uXh8Zdcn--ltkngU9hEnR_Y_Oy4yT_yUYrkex0rp9SIg": 10,
   "e1_AfqPShxShlpPj3BWA3lMKxbZ_kXk3NbyJjZHGTTQZI9Qfeu_8Bpy": 10,
   "e1_AfqPShw7esilH3z0Qn5Z34YAbtTHyIU0c3NBW5D7GGpr0vxEMju8": 10,
   "e1_AfqPShyhwMNKOkHzQ8aTzjSMae9XB_E8Y_9ZlFBJ3nrK6SmaSYA": 9,
@@ -1127,17 +1175,17 @@
   "e1_AfqPShxRjr2TLzXMM4cvjnj7Rwf3P-heXrG7og_qbo0vsJVYFI_P": 1,
   "e1_AfqPShzCEF1aDn94D4MJZjOg4o9WnKiUy_NszFEffptFHWUG5xr5": 1,
   "e1_AfqPShyC6Pjx64zFg5Eo9T_ka5LeES4FFw92XBAt01lWgX9GaF5c": 1,
-  "1089589703636819557": 69,
-  "1089589703636819880": 30,
-  "1089589703636819985": 30,
-  "1089589703636819701": 69,
-  "1089589703636819229": 70,
-  "1089589703636819493": 70,
-  "1089589703636820013": 70,
-  "1089589703636819778": 69,
-  "1089589703636819757": 70,
-  "1089589703636819643": 30,
-  "1089589703636820004": 30,
-  "1089589703636819616": 30
+  "1089589703636819557": 73,
+  "1089589703636819880": 32,
+  "1089589703636819985": 31,
+  "1089589703636819701": 73,
+  "1089589703636819229": 74,
+  "1089589703636819493": 74,
+  "1089589703636820013": 73,
+  "1089589703636819778": 73,
+  "1089589703636819757": 73,
+  "1089589703636819643": 31,
+  "1089589703636820004": 32,
+  "1089589703636819616": 32
  }
 }
