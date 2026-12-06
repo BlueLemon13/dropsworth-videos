@@ -1109,6 +1109,54 @@
    "slot": "B4",
    "topic": "the ignored product everyone scrolled past",
    "hook": "casual secret"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "A1",
+   "topic": "daily scan of saved products across four tabs",
+   "hook": "POV how-to promise"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "A2",
+   "topic": "reading the orders-per-day number on a product card",
+   "hook": "Direct save-this how-to"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "A3",
+   "topic": "ordering stock before validating versus after",
+   "hook": "POV self-deprecating"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "A4",
+   "topic": "validating shipping time with a test order",
+   "hook": "Casual flex"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "B1",
+   "topic": "the thirty-second read: demand, supplier and score",
+   "hook": "POV step-by-step"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "B2",
+   "topic": "rival-store count and steady climb check in four steps",
+   "hook": "Direct how-to"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "B3",
+   "topic": "validating the price point a buyer will pay before listing",
+   "hook": "POV wise"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "B4",
+   "topic": "validating a product in one weekend before quitting the job",
+   "hook": "Casual secret"
   }
  ],
  "clips": {
@@ -1122,7 +1170,7 @@
   "e1_AfqPShxKEub2y35LEwcj5-6_FC_RVAYxT80nV7dy0A_jKZ07Twg": 5,
   "e1_AfqPShxid5adI9k1IDFQZcY79llCvTutrbNTYMUlxamltiDe9yRw": 4,
   "e1_AfqPShzZao19Dk052EWZB4LHwC-D-1CcHmZtGXyYpSa-9bkJuZQA": 4,
-  "e1_AfqPShzK2xUkMqchMBS9X3J8hdRULI2ZyLPkp8ootY039Ctou1U": 10,
+  "e1_AfqPShzK2xUkMqchMBS9X3J8hdRULI2ZyLPkp8ootY039Ctou1U": 11,
   "e1_AfqPShz0T7GzOEWbTNBiCotYwNRwOkhZDdJsOJWkwonZ2Shb1w": 5,
   "e1_AfqPShyq2P8Jtius1kbjFZbD91LpDdkXc9Tsr8AMJ93J2SIKqeY": 4,
   "e1_AfqPShzL55YMsMDQ0j0JktjQFhcvyjNtM4MYFzFpux_kudWcy3E5": 3,
@@ -1151,13 +1199,13 @@
   "e1_AfqPShwLN08iFDDSipBV9nF9BYW0xEOIGKFvTSabJ4bFoxmAhlOdsg": 10,
   "e1_AfqPShxG3Thx5Vs2aCIr-byiwCq89fZt5dAdYMl0PGq-iDHMkcMk0Q": 1,
   "e1_AfqPShwWqXUDitO-UBcqAYOq0bHY6BhudzOthFs3OAbaxD0CRYU0": 1,
-  "e1_AfqPShzKP9dzISDFn4P9QQ_9OptbnVxEEpKzBEcfQYPWX0g88teQcQ": 10,
+  "e1_AfqPShzKP9dzISDFn4P9QQ_9OptbnVxEEpKzBEcfQYPWX0g88teQcQ": 11,
   "e1_AfqPShyupTeF_8OAUyGVLFBTElms-AjY4WBG9rDFNmfeGRngherCcg": 10,
   "e1_AfqPShycG-93VFGGIsf3VGaoBoty9C62NKoYrOw2vp8fmj8RkuTm": 10,
-  "e1_AfqPShwgg2uXh8Zdcn--ltkngU9hEnR_Y_Oy4yT_yUYrkex0rp9SIg": 10,
+  "e1_AfqPShwgg2uXh8Zdcn--ltkngU9hEnR_Y_Oy4yT_yUYrkex0rp9SIg": 11,
   "e1_AfqPShxShlpPj3BWA3lMKxbZ_kXk3NbyJjZHGTTQZI9Qfeu_8Bpy": 10,
   "e1_AfqPShw7esilH3z0Qn5Z34YAbtTHyIU0c3NBW5D7GGpr0vxEMju8": 10,
-  "e1_AfqPShyhwMNKOkHzQ8aTzjSMae9XB_E8Y_9ZlFBJ3nrK6SmaSYA": 9,
+  "e1_AfqPShyhwMNKOkHzQ8aTzjSMae9XB_E8Y_9ZlFBJ3nrK6SmaSYA": 10,
   "e1_AfqPShybSyCBN10YFl1rG3IiLk69aOTX4k-ExhfvNNg5XX-4pt--": 10,
   "e1_AfqPShzwDjcI8pMG8VAKzqyzCESBa6V8kiyXKdnaBw_iZhMSI0Cg": 4,
   "e1_AfqPShxijaqxYO7LbacJehgrr5KMgPO2heZsZHr_CzvUhSgylQ": 1,
@@ -1175,17 +1223,17 @@
   "e1_AfqPShxRjr2TLzXMM4cvjnj7Rwf3P-heXrG7og_qbo0vsJVYFI_P": 1,
   "e1_AfqPShzCEF1aDn94D4MJZjOg4o9WnKiUy_NszFEffptFHWUG5xr5": 1,
   "e1_AfqPShyC6Pjx64zFg5Eo9T_ka5LeES4FFw92XBAt01lWgX9GaF5c": 1,
-  "1089589703636819557": 73,
-  "1089589703636819880": 32,
-  "1089589703636819985": 31,
-  "1089589703636819701": 73,
-  "1089589703636819229": 74,
-  "1089589703636819493": 74,
-  "1089589703636820013": 73,
-  "1089589703636819778": 73,
-  "1089589703636819757": 73,
-  "1089589703636819643": 31,
-  "1089589703636820004": 32,
-  "1089589703636819616": 32
+  "1089589703636819557": 77,
+  "1089589703636819880": 33,
+  "1089589703636819985": 33,
+  "1089589703636819701": 77,
+  "1089589703636819229": 77,
+  "1089589703636819493": 77,
+  "1089589703636820013": 77,
+  "1089589703636819778": 77,
+  "1089589703636819757": 77,
+  "1089589703636819643": 34,
+  "1089589703636820004": 33,
+  "1089589703636819616": 33
  }
 }
