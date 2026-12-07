@@ -1157,6 +1157,54 @@
    "slot": "B4",
    "topic": "validating a product in one weekend before quitting the job",
    "hook": "Casual secret"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "A1",
+   "topic": "full four-step validation on a gym accessory: demand, competition, supplier, product score",
+   "hook": "POV how-to promise"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "A2",
+   "topic": "three-step check on a phone accessory: demand, competition, product score",
+   "hook": "Direct save-this how-to"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "A3",
+   "topic": "keeping a validation spreadsheet instead of buying twelve untested products",
+   "hook": "POV self-deprecating"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "A4",
+   "topic": "one spreadsheet of validated products where nine got cut in a week",
+   "hook": "Casual flex"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "B1",
+   "topic": "sleep accessories niche: demand, supplier price and profit math before buying stock",
+   "hook": "POV step-by-step"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "B2",
+   "topic": "kitchen gadget scan: demand, competition, supplier in three steps",
+   "hook": "Direct save-this how-to"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "B3",
+   "topic": "most products flop because nobody validated them first",
+   "hook": "POV wise"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "B4",
+   "topic": "rival store count dropping over time as a validation signal",
+   "hook": "Casual secret"
   }
  ],
  "clips": {
@@ -1196,17 +1244,17 @@
   "e1_AfqPShwXj_NDJYkjoU37yu_uhYw1ghj6eHEzzv2sSS5tmwZIjXUW": 1,
   "e1_AfqPShx5dhHUvOC6Hcb2MWgQaaZXuk0WuvLPXq6bsmcHcIRwf8_vWw": 1,
   "e1_AfqPShw4F87Ae6QjSETh1Wrld7LKUiAwc-avr7L2YTzF-joONofJ": 1,
-  "e1_AfqPShwLN08iFDDSipBV9nF9BYW0xEOIGKFvTSabJ4bFoxmAhlOdsg": 10,
+  "e1_AfqPShwLN08iFDDSipBV9nF9BYW0xEOIGKFvTSabJ4bFoxmAhlOdsg": 11,
   "e1_AfqPShxG3Thx5Vs2aCIr-byiwCq89fZt5dAdYMl0PGq-iDHMkcMk0Q": 1,
   "e1_AfqPShwWqXUDitO-UBcqAYOq0bHY6BhudzOthFs3OAbaxD0CRYU0": 1,
   "e1_AfqPShzKP9dzISDFn4P9QQ_9OptbnVxEEpKzBEcfQYPWX0g88teQcQ": 11,
-  "e1_AfqPShyupTeF_8OAUyGVLFBTElms-AjY4WBG9rDFNmfeGRngherCcg": 10,
+  "e1_AfqPShyupTeF_8OAUyGVLFBTElms-AjY4WBG9rDFNmfeGRngherCcg": 11,
   "e1_AfqPShycG-93VFGGIsf3VGaoBoty9C62NKoYrOw2vp8fmj8RkuTm": 10,
   "e1_AfqPShwgg2uXh8Zdcn--ltkngU9hEnR_Y_Oy4yT_yUYrkex0rp9SIg": 11,
   "e1_AfqPShxShlpPj3BWA3lMKxbZ_kXk3NbyJjZHGTTQZI9Qfeu_8Bpy": 10,
-  "e1_AfqPShw7esilH3z0Qn5Z34YAbtTHyIU0c3NBW5D7GGpr0vxEMju8": 10,
+  "e1_AfqPShw7esilH3z0Qn5Z34YAbtTHyIU0c3NBW5D7GGpr0vxEMju8": 11,
   "e1_AfqPShyhwMNKOkHzQ8aTzjSMae9XB_E8Y_9ZlFBJ3nrK6SmaSYA": 10,
-  "e1_AfqPShybSyCBN10YFl1rG3IiLk69aOTX4k-ExhfvNNg5XX-4pt--": 10,
+  "e1_AfqPShybSyCBN10YFl1rG3IiLk69aOTX4k-ExhfvNNg5XX-4pt--": 11,
   "e1_AfqPShzwDjcI8pMG8VAKzqyzCESBa6V8kiyXKdnaBw_iZhMSI0Cg": 4,
   "e1_AfqPShxijaqxYO7LbacJehgrr5KMgPO2heZsZHr_CzvUhSgylQ": 1,
   "e1_AfqPShzF-Ewl1x4Z-X6N3sooXsoDIW3EvUSildddQe2TgG4LESJCOw": 1,
@@ -1223,17 +1271,17 @@
   "e1_AfqPShxRjr2TLzXMM4cvjnj7Rwf3P-heXrG7og_qbo0vsJVYFI_P": 1,
   "e1_AfqPShzCEF1aDn94D4MJZjOg4o9WnKiUy_NszFEffptFHWUG5xr5": 1,
   "e1_AfqPShyC6Pjx64zFg5Eo9T_ka5LeES4FFw92XBAt01lWgX9GaF5c": 1,
-  "1089589703636819557": 77,
-  "1089589703636819880": 33,
-  "1089589703636819985": 33,
-  "1089589703636819701": 77,
-  "1089589703636819229": 77,
-  "1089589703636819493": 77,
-  "1089589703636820013": 77,
-  "1089589703636819778": 77,
-  "1089589703636819757": 77,
-  "1089589703636819643": 34,
-  "1089589703636820004": 33,
-  "1089589703636819616": 33
+  "1089589703636819557": 81,
+  "1089589703636819880": 34,
+  "1089589703636819985": 35,
+  "1089589703636819701": 81,
+  "1089589703636819229": 80,
+  "1089589703636819493": 80,
+  "1089589703636820013": 81,
+  "1089589703636819778": 81,
+  "1089589703636819757": 81,
+  "1089589703636819643": 35,
+  "1089589703636820004": 35,
+  "1089589703636819616": 35
  }
 }
