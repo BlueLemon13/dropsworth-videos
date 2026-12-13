@@ -1445,6 +1445,54 @@
    "slot": "B4",
    "topic": "validating buyer age before picking a niche",
    "hook": "casual secret"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "A1",
+   "topic": "dog grooming glove: four-step validation from TikTok link to product score",
+   "hook": "POV how-to promise"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "A2",
+   "topic": "standing desk mat: demand, competition and supplier in three steps",
+   "hook": "Direct save-this how-to"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "A3",
+   "topic": "validating rival price drops before copying any product",
+   "hook": "POV self-deprecating"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "A4",
+   "topic": "validating cancellation requests before every launch",
+   "hook": "casual flex"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "B1",
+   "topic": "electric lint remover: four steps from TikTok link to supplier profit",
+   "hook": "POV step-by-step"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "B2",
+   "topic": "magnetic spice rack: demand and product score in three steps",
+   "hook": "Direct save-this how-to"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "B3",
+   "topic": "validating where returns actually go before launch",
+   "hook": "POV wise"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "B4",
+   "topic": "validating sizing questions from buyers before the first ad",
+   "hook": "casual secret"
   }
  ],
  "clips": {
@@ -1470,7 +1518,7 @@
   "e1_AfqPShwkBhOgODj84XAeVtb4lWR9c7Q7YODSzFzpyVeWbJlMg6H97A": 2,
   "e1_AfqPShwat9Djx7c02oKawQz7RoK80nUjCG32KaSJNC5ItzI6pUoi": 2,
   "e1_AfqPShwso_1O6UuywBVoG93SMYHZElGj4bGRzEywC203Qm0k3AjV": 5,
-  "e1_AfqPShyUXnI4E6qWsPYV_M3_ibcECRZ6eyu0upGnc6E2iJENEtk": 12,
+  "e1_AfqPShyUXnI4E6qWsPYV_M3_ibcECRZ6eyu0upGnc6E2iJENEtk": 13,
   "e1_AfqPShy9brXpekrhsdVcJRtiV6SuKUlHw4HxGUiiObFs1Q555A": 1,
   "e1_AfqPShznMVOvOLkZNe0kR96wAFVxCPEcxo6oBnPY1pJ1zLEEqE8cVA": 1,
   "e1_AfqPShwk1dHs2jbnxOlcTYpk5U8clrb2XzYvldx_Kdrl5cg7ejw03Q": 1,
@@ -1487,13 +1535,13 @@
   "e1_AfqPShwLN08iFDDSipBV9nF9BYW0xEOIGKFvTSabJ4bFoxmAhlOdsg": 12,
   "e1_AfqPShxG3Thx5Vs2aCIr-byiwCq89fZt5dAdYMl0PGq-iDHMkcMk0Q": 1,
   "e1_AfqPShwWqXUDitO-UBcqAYOq0bHY6BhudzOthFs3OAbaxD0CRYU0": 1,
-  "e1_AfqPShzKP9dzISDFn4P9QQ_9OptbnVxEEpKzBEcfQYPWX0g88teQcQ": 12,
+  "e1_AfqPShzKP9dzISDFn4P9QQ_9OptbnVxEEpKzBEcfQYPWX0g88teQcQ": 13,
   "e1_AfqPShyupTeF_8OAUyGVLFBTElms-AjY4WBG9rDFNmfeGRngherCcg": 12,
   "e1_AfqPShycG-93VFGGIsf3VGaoBoty9C62NKoYrOw2vp8fmj8RkuTm": 12,
   "e1_AfqPShwgg2uXh8Zdcn--ltkngU9hEnR_Y_Oy4yT_yUYrkex0rp9SIg": 12,
   "e1_AfqPShxShlpPj3BWA3lMKxbZ_kXk3NbyJjZHGTTQZI9Qfeu_8Bpy": 12,
-  "e1_AfqPShw7esilH3z0Qn5Z34YAbtTHyIU0c3NBW5D7GGpr0vxEMju8": 12,
-  "e1_AfqPShyhwMNKOkHzQ8aTzjSMae9XB_E8Y_9ZlFBJ3nrK6SmaSYA": 12,
+  "e1_AfqPShw7esilH3z0Qn5Z34YAbtTHyIU0c3NBW5D7GGpr0vxEMju8": 13,
+  "e1_AfqPShyhwMNKOkHzQ8aTzjSMae9XB_E8Y_9ZlFBJ3nrK6SmaSYA": 13,
   "e1_AfqPShybSyCBN10YFl1rG3IiLk69aOTX4k-ExhfvNNg5XX-4pt--": 12,
   "e1_AfqPShzwDjcI8pMG8VAKzqyzCESBa6V8kiyXKdnaBw_iZhMSI0Cg": 4,
   "e1_AfqPShxijaqxYO7LbacJehgrr5KMgPO2heZsZHr_CzvUhSgylQ": 1,
@@ -1511,17 +1559,17 @@
   "e1_AfqPShxRjr2TLzXMM4cvjnj7Rwf3P-heXrG7og_qbo0vsJVYFI_P": 1,
   "e1_AfqPShzCEF1aDn94D4MJZjOg4o9WnKiUy_NszFEffptFHWUG5xr5": 1,
   "e1_AfqPShyC6Pjx64zFg5Eo9T_ka5LeES4FFw92XBAt01lWgX9GaF5c": 1,
-  "1089589703636819557": 99,
-  "1089589703636819880": 43,
-  "1089589703636819985": 43,
-  "1089589703636819701": 100,
-  "1089589703636819229": 99,
-  "1089589703636819493": 99,
-  "1089589703636820013": 99,
-  "1089589703636819778": 100,
-  "1089589703636819757": 99,
-  "1089589703636819643": 42,
-  "1089589703636820004": 43,
-  "1089589703636819616": 43
+  "1089589703636819557": 103,
+  "1089589703636819880": 44,
+  "1089589703636819985": 45,
+  "1089589703636819701": 103,
+  "1089589703636819229": 103,
+  "1089589703636819493": 103,
+  "1089589703636820013": 103,
+  "1089589703636819778": 103,
+  "1089589703636819757": 103,
+  "1089589703636819643": 45,
+  "1089589703636820004": 44,
+  "1089589703636819616": 44
  }
 }
