@@ -1541,6 +1541,30 @@
    "slot": "B4",
    "topic": "validating the unboxing clip before the ad",
    "hook": "casual secret"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "A3",
+   "topic": "seasonality: validating the selling window before you buy stock",
+   "hook": "POV self-deprecating"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "A4",
+   "topic": "holding costs: validating how much stock you can afford to sit on",
+   "hook": "casual flex"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "B3",
+   "topic": "payment fees: validating the margin after fees before you list",
+   "hook": "POV wise"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "B4",
+   "topic": "average order value: validating the cart size before picking a product",
+   "hook": "casual secret"
   }
  ],
  "clips": {
@@ -1584,13 +1608,13 @@
   "e1_AfqPShxG3Thx5Vs2aCIr-byiwCq89fZt5dAdYMl0PGq-iDHMkcMk0Q": 1,
   "e1_AfqPShwWqXUDitO-UBcqAYOq0bHY6BhudzOthFs3OAbaxD0CRYU0": 1,
   "e1_AfqPShzKP9dzISDFn4P9QQ_9OptbnVxEEpKzBEcfQYPWX0g88teQcQ": 13,
-  "e1_AfqPShyupTeF_8OAUyGVLFBTElms-AjY4WBG9rDFNmfeGRngherCcg": 12,
+  "e1_AfqPShyupTeF_8OAUyGVLFBTElms-AjY4WBG9rDFNmfeGRngherCcg": 13,
   "e1_AfqPShycG-93VFGGIsf3VGaoBoty9C62NKoYrOw2vp8fmj8RkuTm": 13,
-  "e1_AfqPShwgg2uXh8Zdcn--ltkngU9hEnR_Y_Oy4yT_yUYrkex0rp9SIg": 12,
-  "e1_AfqPShxShlpPj3BWA3lMKxbZ_kXk3NbyJjZHGTTQZI9Qfeu_8Bpy": 12,
+  "e1_AfqPShwgg2uXh8Zdcn--ltkngU9hEnR_Y_Oy4yT_yUYrkex0rp9SIg": 13,
+  "e1_AfqPShxShlpPj3BWA3lMKxbZ_kXk3NbyJjZHGTTQZI9Qfeu_8Bpy": 13,
   "e1_AfqPShw7esilH3z0Qn5Z34YAbtTHyIU0c3NBW5D7GGpr0vxEMju8": 13,
   "e1_AfqPShyhwMNKOkHzQ8aTzjSMae9XB_E8Y_9ZlFBJ3nrK6SmaSYA": 13,
-  "e1_AfqPShybSyCBN10YFl1rG3IiLk69aOTX4k-ExhfvNNg5XX-4pt--": 12,
+  "e1_AfqPShybSyCBN10YFl1rG3IiLk69aOTX4k-ExhfvNNg5XX-4pt--": 13,
   "e1_AfqPShzwDjcI8pMG8VAKzqyzCESBa6V8kiyXKdnaBw_iZhMSI0Cg": 4,
   "e1_AfqPShxijaqxYO7LbacJehgrr5KMgPO2heZsZHr_CzvUhSgylQ": 1,
   "e1_AfqPShzF-Ewl1x4Z-X6N3sooXsoDIW3EvUSildddQe2TgG4LESJCOw": 1,
@@ -1607,17 +1631,17 @@
   "e1_AfqPShxRjr2TLzXMM4cvjnj7Rwf3P-heXrG7og_qbo0vsJVYFI_P": 1,
   "e1_AfqPShzCEF1aDn94D4MJZjOg4o9WnKiUy_NszFEffptFHWUG5xr5": 1,
   "e1_AfqPShyC6Pjx64zFg5Eo9T_ka5LeES4FFw92XBAt01lWgX9GaF5c": 1,
-  "1089589703636819557": 107,
-  "1089589703636819880": 46,
-  "1089589703636819985": 46,
-  "1089589703636819701": 107,
-  "1089589703636819229": 107,
-  "1089589703636819493": 107,
-  "1089589703636820013": 107,
-  "1089589703636819778": 106,
-  "1089589703636819757": 106,
-  "1089589703636819643": 46,
-  "1089589703636820004": 46,
-  "1089589703636819616": 46
+  "1089589703636819557": 110,
+  "1089589703636819880": 48,
+  "1089589703636819985": 48,
+  "1089589703636819701": 111,
+  "1089589703636819229": 111,
+  "1089589703636819493": 110,
+  "1089589703636820013": 111,
+  "1089589703636819778": 110,
+  "1089589703636819757": 110,
+  "1089589703636819643": 48,
+  "1089589703636820004": 47,
+  "1089589703636819616": 47
  }
 }
