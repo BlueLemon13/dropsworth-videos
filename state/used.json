@@ -1733,6 +1733,54 @@
    "slot": "B4",
    "topic": "wholesale minimum order size: validating it against demand before buying stock",
    "hook": "Casual secret"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "A1",
+   "topic": "posture corrector: full four-step validation from demand to product score",
+   "hook": "POV how-to promise"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "A2",
+   "topic": "three-step check on a bluetooth earbud case: demand, competition, supplier",
+   "hook": "Direct save-this how-to"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "A3",
+   "topic": "validating the sales to views ratio before buying stock",
+   "hook": "POV self-deprecating"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "A4",
+   "topic": "validating the impulse price range before picking a product",
+   "hook": "Casual flex"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "B1",
+   "topic": "sunrise alarm clock: four-step read from TikTok link to product score",
+   "hook": "POV step-by-step"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "B2",
+   "topic": "bamboo cutting board: reading demand properly, then competition and product score in three steps",
+   "hook": "Direct save-this how-to"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "B3",
+   "topic": "validating whether a product needs a demo to sell",
+   "hook": "POV wise"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "B4",
+   "topic": "validating the device split of buyers before picking a niche",
+   "hook": "Casual secret"
   }
  ],
  "clips": {
@@ -1758,13 +1806,13 @@
   "e1_AfqPShwkBhOgODj84XAeVtb4lWR9c7Q7YODSzFzpyVeWbJlMg6H97A": 2,
   "e1_AfqPShwat9Djx7c02oKawQz7RoK80nUjCG32KaSJNC5ItzI6pUoi": 2,
   "e1_AfqPShwso_1O6UuywBVoG93SMYHZElGj4bGRzEywC203Qm0k3AjV": 5,
-  "e1_AfqPShyUXnI4E6qWsPYV_M3_ibcECRZ6eyu0upGnc6E2iJENEtk": 14,
+  "e1_AfqPShyUXnI4E6qWsPYV_M3_ibcECRZ6eyu0upGnc6E2iJENEtk": 15,
   "e1_AfqPShy9brXpekrhsdVcJRtiV6SuKUlHw4HxGUiiObFs1Q555A": 1,
   "e1_AfqPShznMVOvOLkZNe0kR96wAFVxCPEcxo6oBnPY1pJ1zLEEqE8cVA": 1,
   "e1_AfqPShwk1dHs2jbnxOlcTYpk5U8clrb2XzYvldx_Kdrl5cg7ejw03Q": 1,
   "e1_AfqPShxn75MDlsMvBUf05rZFWmKlVfCR6FMjp3Kog9o-71i-aqI": 14,
   "e1_AfqPShziUI1NQfISz_DOwN93RBtX8AXL9QwXNKou9swrFDXLm0k": 3,
-  "e1_AfqPShyJ-17N5GYjLde8K55J_nGcLgHatLnqVyomrwmx1KC8Tw": 14,
+  "e1_AfqPShyJ-17N5GYjLde8K55J_nGcLgHatLnqVyomrwmx1KC8Tw": 15,
   "e1_AfqPShw5g406W9_cecFQGs-JfBKWrm4ehcftyCJILt6OfcH--g": 1,
   "e1_AfqPShyIyH3pf6joukXOa4yeDx4yg4frZ2euxJJ5cCSHsM4GgZU": 1,
   "e1_AfqPShwF8uq69-Rt2kNXU7J5G2PvJ2RFX3cqvyWP9OdbOG_8xHXEtA": 1,
@@ -1772,14 +1820,14 @@
   "e1_AfqPShwXj_NDJYkjoU37yu_uhYw1ghj6eHEzzv2sSS5tmwZIjXUW": 1,
   "e1_AfqPShx5dhHUvOC6Hcb2MWgQaaZXuk0WuvLPXq6bsmcHcIRwf8_vWw": 1,
   "e1_AfqPShw4F87Ae6QjSETh1Wrld7LKUiAwc-avr7L2YTzF-joONofJ": 1,
-  "e1_AfqPShwLN08iFDDSipBV9nF9BYW0xEOIGKFvTSabJ4bFoxmAhlOdsg": 14,
+  "e1_AfqPShwLN08iFDDSipBV9nF9BYW0xEOIGKFvTSabJ4bFoxmAhlOdsg": 15,
   "e1_AfqPShxG3Thx5Vs2aCIr-byiwCq89fZt5dAdYMl0PGq-iDHMkcMk0Q": 1,
   "e1_AfqPShwWqXUDitO-UBcqAYOq0bHY6BhudzOthFs3OAbaxD0CRYU0": 1,
   "e1_AfqPShzKP9dzISDFn4P9QQ_9OptbnVxEEpKzBEcfQYPWX0g88teQcQ": 14,
   "e1_AfqPShyupTeF_8OAUyGVLFBTElms-AjY4WBG9rDFNmfeGRngherCcg": 15,
   "e1_AfqPShycG-93VFGGIsf3VGaoBoty9C62NKoYrOw2vp8fmj8RkuTm": 15,
   "e1_AfqPShwgg2uXh8Zdcn--ltkngU9hEnR_Y_Oy4yT_yUYrkex0rp9SIg": 14,
-  "e1_AfqPShxShlpPj3BWA3lMKxbZ_kXk3NbyJjZHGTTQZI9Qfeu_8Bpy": 14,
+  "e1_AfqPShxShlpPj3BWA3lMKxbZ_kXk3NbyJjZHGTTQZI9Qfeu_8Bpy": 15,
   "e1_AfqPShw7esilH3z0Qn5Z34YAbtTHyIU0c3NBW5D7GGpr0vxEMju8": 14,
   "e1_AfqPShyhwMNKOkHzQ8aTzjSMae9XB_E8Y_9ZlFBJ3nrK6SmaSYA": 14,
   "e1_AfqPShybSyCBN10YFl1rG3IiLk69aOTX4k-ExhfvNNg5XX-4pt--": 14,
@@ -1799,17 +1847,17 @@
   "e1_AfqPShxRjr2TLzXMM4cvjnj7Rwf3P-heXrG7og_qbo0vsJVYFI_P": 1,
   "e1_AfqPShzCEF1aDn94D4MJZjOg4o9WnKiUy_NszFEffptFHWUG5xr5": 1,
   "e1_AfqPShyC6Pjx64zFg5Eo9T_ka5LeES4FFw92XBAt01lWgX9GaF5c": 1,
-  "1089589703636819557": 125,
-  "1089589703636819880": 54,
-  "1089589703636819985": 54,
-  "1089589703636819701": 126,
-  "1089589703636819229": 126,
-  "1089589703636819493": 125,
-  "1089589703636820013": 125,
-  "1089589703636819778": 125,
-  "1089589703636819757": 125,
-  "1089589703636819643": 54,
-  "1089589703636820004": 54,
-  "1089589703636819616": 54
+  "1089589703636819557": 129,
+  "1089589703636819880": 55,
+  "1089589703636819985": 55,
+  "1089589703636819701": 129,
+  "1089589703636819229": 129,
+  "1089589703636819493": 129,
+  "1089589703636820013": 129,
+  "1089589703636819778": 129,
+  "1089589703636819757": 129,
+  "1089589703636819643": 56,
+  "1089589703636820004": 56,
+  "1089589703636819616": 56
  }
 }
