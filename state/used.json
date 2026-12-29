@@ -2165,6 +2165,30 @@
    "slot": "B4",
    "topic": "validating the cancellation rate on subscription bundles",
    "hook": "casual secret"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "A3",
+   "topic": "validating your cart abandonment rate before touching ads",
+   "hook": "POV wise"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "A4",
+   "topic": "validating ad frequency before refreshing creatives",
+   "hook": "casual flex"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "B3",
+   "topic": "validating thank you page upsells before raising your prices",
+   "hook": "POV wise"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "B4",
+   "topic": "validating your average order value before picking a product",
+   "hook": "casual secret"
   }
  ],
  "clips": {
@@ -2209,12 +2233,12 @@
   "e1_AfqPShwWqXUDitO-UBcqAYOq0bHY6BhudzOthFs3OAbaxD0CRYU0": 1,
   "e1_AfqPShzKP9dzISDFn4P9QQ_9OptbnVxEEpKzBEcfQYPWX0g88teQcQ": 17,
   "e1_AfqPShyupTeF_8OAUyGVLFBTElms-AjY4WBG9rDFNmfeGRngherCcg": 17,
-  "e1_AfqPShycG-93VFGGIsf3VGaoBoty9C62NKoYrOw2vp8fmj8RkuTm": 17,
-  "e1_AfqPShwgg2uXh8Zdcn--ltkngU9hEnR_Y_Oy4yT_yUYrkex0rp9SIg": 17,
-  "e1_AfqPShxShlpPj3BWA3lMKxbZ_kXk3NbyJjZHGTTQZI9Qfeu_8Bpy": 17,
+  "e1_AfqPShycG-93VFGGIsf3VGaoBoty9C62NKoYrOw2vp8fmj8RkuTm": 18,
+  "e1_AfqPShwgg2uXh8Zdcn--ltkngU9hEnR_Y_Oy4yT_yUYrkex0rp9SIg": 18,
+  "e1_AfqPShxShlpPj3BWA3lMKxbZ_kXk3NbyJjZHGTTQZI9Qfeu_8Bpy": 18,
   "e1_AfqPShw7esilH3z0Qn5Z34YAbtTHyIU0c3NBW5D7GGpr0vxEMju8": 17,
   "e1_AfqPShyhwMNKOkHzQ8aTzjSMae9XB_E8Y_9ZlFBJ3nrK6SmaSYA": 17,
-  "e1_AfqPShybSyCBN10YFl1rG3IiLk69aOTX4k-ExhfvNNg5XX-4pt--": 17,
+  "e1_AfqPShybSyCBN10YFl1rG3IiLk69aOTX4k-ExhfvNNg5XX-4pt--": 18,
   "e1_AfqPShzwDjcI8pMG8VAKzqyzCESBa6V8kiyXKdnaBw_iZhMSI0Cg": 4,
   "e1_AfqPShxijaqxYO7LbacJehgrr5KMgPO2heZsZHr_CzvUhSgylQ": 1,
   "e1_AfqPShzF-Ewl1x4Z-X6N3sooXsoDIW3EvUSildddQe2TgG4LESJCOw": 1,
@@ -2231,17 +2255,17 @@
   "e1_AfqPShxRjr2TLzXMM4cvjnj7Rwf3P-heXrG7og_qbo0vsJVYFI_P": 1,
   "e1_AfqPShzCEF1aDn94D4MJZjOg4o9WnKiUy_NszFEffptFHWUG5xr5": 1,
   "e1_AfqPShyC6Pjx64zFg5Eo9T_ka5LeES4FFw92XBAt01lWgX9GaF5c": 1,
-  "1089589703636819557": 158,
-  "1089589703636819880": 68,
-  "1089589703636819985": 69,
-  "1089589703636819701": 159,
-  "1089589703636819229": 159,
-  "1089589703636819493": 159,
-  "1089589703636820013": 159,
-  "1089589703636819778": 159,
-  "1089589703636819757": 158,
-  "1089589703636819643": 68,
-  "1089589703636820004": 68,
-  "1089589703636819616": 69
+  "1089589703636819557": 162,
+  "1089589703636819880": 70,
+  "1089589703636819985": 70,
+  "1089589703636819701": 162,
+  "1089589703636819229": 162,
+  "1089589703636819493": 163,
+  "1089589703636820013": 163,
+  "1089589703636819778": 163,
+  "1089589703636819757": 162,
+  "1089589703636819643": 70,
+  "1089589703636820004": 70,
+  "1089589703636819616": 70
  }
 }
