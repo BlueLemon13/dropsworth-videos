@@ -2213,6 +2213,30 @@
    "slot": "B4",
    "topic": "validating how many sizes buyers actually want before listing",
    "hook": "casual secret"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "A3",
+   "topic": "validating the time to first sale after launch",
+   "hook": "POV self-deprecating"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "A4",
+   "topic": "validating seasonal demand before buying stock",
+   "hook": "Casual flex"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "B3",
+   "topic": "validating the packaging photo before shooting ads",
+   "hook": "POV wise"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "B4",
+   "topic": "validating the email open rate before sending a discount",
+   "hook": "Casual secret"
   }
  ],
  "clips": {
@@ -2226,7 +2250,7 @@
   "e1_AfqPShxKEub2y35LEwcj5-6_FC_RVAYxT80nV7dy0A_jKZ07Twg": 5,
   "e1_AfqPShxid5adI9k1IDFQZcY79llCvTutrbNTYMUlxamltiDe9yRw": 4,
   "e1_AfqPShzZao19Dk052EWZB4LHwC-D-1CcHmZtGXyYpSa-9bkJuZQA": 4,
-  "e1_AfqPShzK2xUkMqchMBS9X3J8hdRULI2ZyLPkp8ootY039Ctou1U": 17,
+  "e1_AfqPShzK2xUkMqchMBS9X3J8hdRULI2ZyLPkp8ootY039Ctou1U": 18,
   "e1_AfqPShz0T7GzOEWbTNBiCotYwNRwOkhZDdJsOJWkwonZ2Shb1w": 5,
   "e1_AfqPShyq2P8Jtius1kbjFZbD91LpDdkXc9Tsr8AMJ93J2SIKqeY": 4,
   "e1_AfqPShzL55YMsMDQ0j0JktjQFhcvyjNtM4MYFzFpux_kudWcy3E5": 3,
@@ -2255,13 +2279,13 @@
   "e1_AfqPShwLN08iFDDSipBV9nF9BYW0xEOIGKFvTSabJ4bFoxmAhlOdsg": 18,
   "e1_AfqPShxG3Thx5Vs2aCIr-byiwCq89fZt5dAdYMl0PGq-iDHMkcMk0Q": 1,
   "e1_AfqPShwWqXUDitO-UBcqAYOq0bHY6BhudzOthFs3OAbaxD0CRYU0": 1,
-  "e1_AfqPShzKP9dzISDFn4P9QQ_9OptbnVxEEpKzBEcfQYPWX0g88teQcQ": 17,
-  "e1_AfqPShyupTeF_8OAUyGVLFBTElms-AjY4WBG9rDFNmfeGRngherCcg": 17,
+  "e1_AfqPShzKP9dzISDFn4P9QQ_9OptbnVxEEpKzBEcfQYPWX0g88teQcQ": 18,
+  "e1_AfqPShyupTeF_8OAUyGVLFBTElms-AjY4WBG9rDFNmfeGRngherCcg": 18,
   "e1_AfqPShycG-93VFGGIsf3VGaoBoty9C62NKoYrOw2vp8fmj8RkuTm": 18,
   "e1_AfqPShwgg2uXh8Zdcn--ltkngU9hEnR_Y_Oy4yT_yUYrkex0rp9SIg": 18,
   "e1_AfqPShxShlpPj3BWA3lMKxbZ_kXk3NbyJjZHGTTQZI9Qfeu_8Bpy": 18,
   "e1_AfqPShw7esilH3z0Qn5Z34YAbtTHyIU0c3NBW5D7GGpr0vxEMju8": 18,
-  "e1_AfqPShyhwMNKOkHzQ8aTzjSMae9XB_E8Y_9ZlFBJ3nrK6SmaSYA": 17,
+  "e1_AfqPShyhwMNKOkHzQ8aTzjSMae9XB_E8Y_9ZlFBJ3nrK6SmaSYA": 18,
   "e1_AfqPShybSyCBN10YFl1rG3IiLk69aOTX4k-ExhfvNNg5XX-4pt--": 18,
   "e1_AfqPShzwDjcI8pMG8VAKzqyzCESBa6V8kiyXKdnaBw_iZhMSI0Cg": 4,
   "e1_AfqPShxijaqxYO7LbacJehgrr5KMgPO2heZsZHr_CzvUhSgylQ": 1,
@@ -2279,17 +2303,17 @@
   "e1_AfqPShxRjr2TLzXMM4cvjnj7Rwf3P-heXrG7og_qbo0vsJVYFI_P": 1,
   "e1_AfqPShzCEF1aDn94D4MJZjOg4o9WnKiUy_NszFEffptFHWUG5xr5": 1,
   "e1_AfqPShyC6Pjx64zFg5Eo9T_ka5LeES4FFw92XBAt01lWgX9GaF5c": 1,
-  "1089589703636819557": 166,
-  "1089589703636819880": 72,
-  "1089589703636819985": 71,
-  "1089589703636819701": 166,
-  "1089589703636819229": 166,
-  "1089589703636819493": 166,
-  "1089589703636820013": 166,
-  "1089589703636819778": 167,
-  "1089589703636819757": 166,
-  "1089589703636819643": 71,
-  "1089589703636820004": 72,
-  "1089589703636819616": 72
+  "1089589703636819557": 170,
+  "1089589703636819880": 73,
+  "1089589703636819985": 73,
+  "1089589703636819701": 170,
+  "1089589703636819229": 170,
+  "1089589703636819493": 170,
+  "1089589703636820013": 170,
+  "1089589703636819778": 170,
+  "1089589703636819757": 169,
+  "1089589703636819643": 74,
+  "1089589703636820004": 73,
+  "1089589703636819616": 73
  }
 }
